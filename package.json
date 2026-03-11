@@ -1,5 +1,5 @@
 {
-  "name": "sagor-core",
+  "name": "sagor-alldl-core",
   "version": "0.0.2",
   "description": "Fetch Url Downloads From Instagram & Facebook & TikTok & YouTube & Twitter & Google Drive & Pintarest & likee & threads",
   "main": "src/index.js",
